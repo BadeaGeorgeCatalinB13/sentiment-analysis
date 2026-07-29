@@ -1,0 +1,9 @@
+# Kaggle API credentials — never commit
+kaggle.json
+
+# Generated model artifacts (produced by running the notebook)
+*.pkl
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
